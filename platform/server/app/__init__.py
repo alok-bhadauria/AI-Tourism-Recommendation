@@ -1,0 +1,1 @@
+"""IntelliWander FastAPI application package."""
