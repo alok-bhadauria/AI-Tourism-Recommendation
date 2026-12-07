@@ -1,0 +1,52 @@
+{
+  "project": "IntelliWander",
+  "version": "1.0.0",
+  "logDir": "logs",
+  "pidFile": "logs/launcher-pids.json",
+  "services": [
+    {
+      "id": "backend",
+      "name": "FastAPI Backend API",
+      "description": "Uvicorn ASGI modular monolith + LangGraph 7-agent orchestrator",
+      "host": "127.0.0.1",
+      "port": 8000,
+      "url": "http://127.0.0.1:8000/docs",
+      "healthUrl": "http://127.0.0.1:8000/api/v1/health/ready",
+      "cwd": "platform/server",
+      "executable": "platform/server/.venv/Scripts/uvicorn.exe",
+      "args": [
+        "app.main:app",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "8000",
+        "--reload"
+      ],
+      "cmdSignature": "app.main:app",
+      "startupTimeoutSec": 25
+    },
+    {
+      "id": "frontend",
+      "name": "React + Vite Frontend",
+      "description": "Vite 8 dev server serving Tailwind v4 SPA & Leaflet maps",
+      "host": "localhost",
+      "port": 5173,
+      "url": "http://localhost:5173",
+      "healthUrl": "http://localhost:5173/",
+      "cwd": "platform/client",
+      "executable": "cmd.exe",
+      "args": [
+        "/c",
+        "npm",
+        "run",
+        "dev",
+        "--",
+        "--port",
+        "5173",
+        "--strictPort"
+      ],
+      "cmdSignature": "vite",
+      "startupTimeoutSec": 20
+    }
+  ]
+}

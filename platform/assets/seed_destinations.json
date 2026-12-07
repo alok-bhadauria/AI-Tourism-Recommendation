@@ -1,0 +1,1006 @@
+{
+  "catalogVersion": "1.0.0",
+  "verifiedAsOf": "2026-12-01T00:00:00Z",
+  "destinations": [
+    {
+      "slug": "annapurna-circuit-nepal",
+      "name": "Annapurna Circuit",
+      "country": "Nepal — Gandaki Province",
+      "region_type": "trek_corridor",
+      "summary": "Classic high-altitude Himalayan circuit traversing lush subtropical valleys, Tibetan-influenced villages in Manang, the 5,416m Thorong La Pass, and the Kali Gandaki gorge back to Pokhara.",
+      "tags": ["trekking", "mountains", "himalayas", "backpacking", "adventure", "nature", "culture"],
+      "terrain_tags": ["himalayan", "alpine_pass", "river_gorge", "mountain_trail"],
+      "difficulty_level": "strenuous",
+      "elevation_range_m": {"min": 820, "max": 5416},
+      "recommended_days_range": {"min": 10, "max": 18},
+      "geo_coords": {"type": "Point", "coordinates": [84.019, 28.665]},
+      "route_waypoints": [
+        {"name": "Kathmandu (Thamel Prep Hub)", "coords": [85.3123, 27.7154], "elevation_m": 1400},
+        {"name": "Besisahar (Gateway Town)", "coords": [84.3775, 28.2342], "elevation_m": 760},
+        {"name": "Chame", "coords": [84.2344, 28.5542], "elevation_m": 2670},
+        {"name": "Manang (Acclimatization Hub)", "coords": [84.0228, 28.6659], "elevation_m": 3540},
+        {"name": "Thorong Phedi High Camp", "coords": [83.9597, 28.7801], "elevation_m": 4525},
+        {"name": "Thorong La Pass", "coords": [83.9378, 28.7936], "elevation_m": 5416},
+        {"name": "Muktinath", "coords": [83.8712, 28.8168], "elevation_m": 3800},
+        {"name": "Jomsom (Lower Mustang Exit)", "coords": [83.7294, 28.7805], "elevation_m": 2743},
+        {"name": "Pokhara (Lakeside Recovery)", "coords": [83.9595, 28.2096], "elevation_m": 822}
+      ],
+      "best_seasons": ["october", "november", "march", "april", "autumn", "spring"],
+      "climate_summary": {"spring": [2, 16, "low"], "monsoon": [10, 21, "high"], "autumn": [1, 15, "low"], "winter": [-8, 8, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 32.0, "moderate": 58.0, "luxury": 120.0},
+      "connectivity_profile": {
+        "intl_airports": ["Tribhuvan International Airport (KTM), Kathmandu"],
+        "domestic_airports": ["Pokhara International Airport (PKR)", "Jomsom Airport (JMO) - weather dependent"],
+        "rail_stations": [],
+        "road_gateways": ["Kathmandu to Besisahar tourist bus/jeep (~6-8 hrs)", "Besisahar to Chame 4WD shared jeep"]
+      },
+      "permit_requirements": [
+        {"name": "Annapurna Conservation Area Permit (ACAP)", "estimated_fee": 23.0, "currency_code": "USD", "authority": "Nepal Tourism Board (NTB)", "notes": "Approx. NPR 3,000 for foreign nationals; verify current fee before travel."},
+        {"name": "TIMS Card / Trekking Registration", "estimated_fee": 15.0, "currency_code": "USD", "authority": "NTB / TAAN", "notes": "Rules around solo trekking & licensed guides are enforced per current Nepal policy; verify before departure."}
+      ],
+      "popularity_score": 0.94,
+      "seed_pois": [
+        {"name": "HRA Medical Aid Post (Manang)", "poi_type": "medical_pharmacy", "coords": [84.0215, 28.6652], "elevation_m": 3540, "indoor_flag": true},
+        {"name": "Safe Drinking Water Refill Station Manang", "poi_type": "water_refill", "coords": [84.0231, 28.6661], "elevation_m": 3540, "indoor_flag": false},
+        {"name": "Gangapurna Glacial Lake Viewpoint", "poi_type": "attraction", "coords": [84.0239, 28.6602], "elevation_m": 3550, "indoor_flag": false},
+        {"name": "Braga Monastery", "poi_type": "attraction", "coords": [84.0419, 28.6619], "elevation_m": 3475, "indoor_flag": true}
+      ]
+    },
+    {
+      "slug": "langtang-valley-nepal",
+      "name": "Langtang Valley Trek",
+      "country": "Nepal — Bagmati Province",
+      "region_type": "trek_corridor",
+      "summary": "Accessible Himalayan valley trek closest to Kathmandu featuring alpine pastures, Tamang heritage villages, Kyanjin Gompa monastery, and glaciers.",
+      "tags": ["trekking", "mountains", "himalayas", "backpacking", "nature", "culture"],
+      "terrain_tags": ["himalayan", "valley_trail", "glacier_view"],
+      "difficulty_level": "moderate",
+      "elevation_range_m": {"min": 1460, "max": 4984},
+      "recommended_days_range": {"min": 7, "max": 11},
+      "geo_coords": {"type": "Point", "coordinates": [85.561, 28.213]},
+      "route_waypoints": [
+        {"name": "Syabrubesi", "coords": [85.3372, 28.1636], "elevation_m": 1460},
+        {"name": "Lama Hotel", "coords": [85.4422, 28.1728], "elevation_m": 2470},
+        {"name": "Langtang Village", "coords": [85.5112, 28.2128], "elevation_m": 3430},
+        {"name": "Kyanjin Gompa", "coords": [85.5653, 28.2136], "elevation_m": 3870}
+      ],
+      "best_seasons": ["october", "november", "march", "april", "may", "autumn", "spring"],
+      "climate_summary": {"spring": [3, 15, "low"], "monsoon": [11, 20, "high"], "autumn": [2, 14, "low"], "winter": [-6, 8, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 30.0, "moderate": 52.0, "luxury": 100.0},
+      "connectivity_profile": {
+        "intl_airports": ["Tribhuvan International Airport (KTM), Kathmandu"],
+        "domestic_airports": [],
+        "rail_stations": [],
+        "road_gateways": ["Kathmandu Machhapokhari bus/jeep to Syabrubesi (~6-8 hrs)"]
+      },
+      "permit_requirements": [
+        {"name": "Langtang National Park Entry Permit", "estimated_fee": 23.0, "currency_code": "USD", "authority": "DNPWC Nepal", "notes": "Approx. NPR 3,000 + VAT; verify at Dhunche checkpoint."}
+      ],
+      "popularity_score": 0.86
+    },
+    {
+      "slug": "dharamshala-mcleodganj-india",
+      "name": "Dharamshala & McLeod Ganj",
+      "country": "India — Himachal Pradesh",
+      "region_type": "region",
+      "summary": "Serene Dhauladhar foothill sanctuary blending Tibetan monasteries, pine forest day hikes to Triund, Norbulingka arts, and relaxed Himalayan cafes.",
+      "tags": ["mountains", "heritage", "culture", "nature", "cuisine", "backpacking", "quiet", "wellness"],
+      "terrain_tags": ["foothills", "pine_forest", "mountain_ridge"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 1450, "max": 2850},
+      "recommended_days_range": {"min": 3, "max": 7},
+      "geo_coords": {"type": "Point", "coordinates": [76.3234, 32.219]},
+      "best_seasons": ["march", "april", "may", "october", "november", "spring", "autumn"],
+      "climate_summary": {"spring": [12, 24, "low"], "monsoon": [17, 25, "high"], "autumn": [10, 21, "low"], "winter": [3, 14, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 24.0, "moderate": 48.0, "luxury": 115.0},
+      "connectivity_profile": {
+        "intl_airports": ["Indira Gandhi International Airport (DEL), New Delhi", "Sri Guru Ram Dass Jee (ATQ), Amritsar"],
+        "domestic_airports": ["Kangra Airport (DHM), Gaggal (~18 km)"],
+        "rail_stations": ["Pathankot Cantt Junction (~85 km)"],
+        "road_gateways": ["Overnight Volvo bus from New Delhi ISBT Kashmere Gate (~10-12 hrs)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.89,
+      "seed_pois": [
+        {"name": "Tsuglagkhang Complex & Dalai Lama Temple", "poi_type": "attraction", "coords": [76.3253, 32.2333], "indoor_flag": true},
+        {"name": "Bhagsunag Waterfall Trail", "poi_type": "attraction", "coords": [76.3375, 32.2471], "indoor_flag": false},
+        {"name": "Norbulingka Institute", "poi_type": "attraction", "coords": [76.3733, 32.1778], "indoor_flag": true},
+        {"name": "Kangra Art Museum", "poi_type": "attraction", "coords": [76.3198, 32.2089], "indoor_flag": true}
+      ]
+    },
+    {
+      "slug": "udaipur-kumbhalgarh-india",
+      "name": "Udaipur & Kumbhalgarh",
+      "country": "India — Rajasthan",
+      "region_type": "region",
+      "summary": "Lakeside Mewar heritage city paired with the Aravalli hill fortress of Kumbhalgarh, historic palaces, artisan bazaars, and Rajasthani cuisine.",
+      "tags": ["heritage", "culture", "lakes", "cuisine", "photography", "architecture", "quiet"],
+      "terrain_tags": ["lakeside", "arid_hills", "historic_fort"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 580, "max": 1100},
+      "recommended_days_range": {"min": 3, "max": 6},
+      "geo_coords": {"type": "Point", "coordinates": [73.7125, 24.5854]},
+      "best_seasons": ["october", "november", "december", "january", "february", "winter", "autumn"],
+      "climate_summary": {"spring": [19, 34, "low"], "monsoon": [24, 32, "moderate"], "autumn": [15, 29, "low"], "winter": [9, 25, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 28.0, "moderate": 60.0, "luxury": 180.0},
+      "connectivity_profile": {
+        "intl_airports": ["New Delhi (DEL)", "Mumbai (BOM)"],
+        "domestic_airports": ["Maharana Pratap Airport (UDR), Udaipur"],
+        "rail_stations": ["Udaipur City Railway Station (UDZ)"],
+        "road_gateways": ["NH48 / Kumbhalgarh taxi transfer (~2 hrs from Udaipur)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.91
+    },
+    {
+      "slug": "jaipur-amber-india",
+      "name": "Jaipur Heritage Circuit",
+      "country": "India — Rajasthan",
+      "region_type": "city",
+      "summary": "Pink City palaces, Amber Fort, Jantar Mantar observatory, stepwells, and bustling textile and culinary heritage lanes.",
+      "tags": ["heritage", "culture", "architecture", "cuisine", "shopping", "photography"],
+      "terrain_tags": ["urban", "fort_hills"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 420, "max": 600},
+      "recommended_days_range": {"min": 2, "max": 5},
+      "geo_coords": {"type": "Point", "coordinates": [75.7873, 26.9124]},
+      "best_seasons": ["october", "november", "december", "january", "february", "march", "winter"],
+      "climate_summary": {"spring": [20, 35, "low"], "monsoon": [26, 34, "moderate"], "autumn": [17, 30, "low"], "winter": [9, 24, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 25.0, "moderate": 55.0, "luxury": 170.0},
+      "connectivity_profile": {
+        "intl_airports": ["Jaipur International Airport (JAI)"],
+        "domestic_airports": ["Jaipur (JAI)"],
+        "rail_stations": ["Jaipur Junction (JP)"],
+        "road_gateways": ["Delhi-Mumbai Expressway / NH48 (~4.5 hrs from Delhi)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.9
+    },
+    {
+      "slug": "almora-binsar-india",
+      "name": "Almora & Binsar Sanctuary",
+      "country": "India — Uttarakhand",
+      "region_type": "region",
+      "summary": "Quiet Kumaon ridge town and oak/rhododendron wildlife sanctuary offering panoramic Nanda Devi peaks, village homestays, and slow mountain travel.",
+      "tags": ["mountains", "nature", "quiet", "wildlife", "hiking", "eco", "backpacking"],
+      "terrain_tags": ["himalayan_foothills", "oak_forest", "mountain_ridge"],
+      "difficulty_level": "moderate",
+      "elevation_range_m": {"min": 1600, "max": 2412},
+      "recommended_days_range": {"min": 3, "max": 6},
+      "geo_coords": {"type": "Point", "coordinates": [79.6591, 29.5971]},
+      "best_seasons": ["march", "april", "may", "october", "november", "december", "autumn", "spring"],
+      "climate_summary": {"spring": [10, 23, "low"], "monsoon": [16, 24, "high"], "autumn": [9, 20, "low"], "winter": [2, 13, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 22.0, "moderate": 45.0, "luxury": 110.0},
+      "connectivity_profile": {
+        "intl_airports": ["Indira Gandhi International (DEL)"],
+        "domestic_airports": ["Pantnagar Airport (PGH, ~115 km)"],
+        "rail_stations": ["Kathgodam Railway Station (KGM, ~82 km)"],
+        "road_gateways": ["Kathgodam to Almora mountain taxi/bus (~3 hrs)"]
+      },
+      "permit_requirements": [
+        {"name": "Binsar Wildlife Sanctuary Entry Fee", "estimated_fee": 3.0, "currency_code": "USD", "authority": "Uttarakhand Forest Dept.", "notes": "Gate entry paid per visit; higher rate for vehicles."}
+      ],
+      "popularity_score": 0.78
+    },
+    {
+      "slug": "rishikesh-uttarakhand-india",
+      "name": "Rishikesh & Ganga Foothills",
+      "country": "India — Uttarakhand",
+      "region_type": "region",
+      "summary": "Riverside yoga capital and adventure hub offering Ganga aarti rituals, suspension bridges, white-water rafting, waterfalls, and forest trails.",
+      "tags": ["wellness", "yoga", "adventure", "river", "mountains", "backpacking", "spiritual"],
+      "terrain_tags": ["river_valley", "foothills"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 340, "max": 900},
+      "recommended_days_range": {"min": 2, "max": 6},
+      "geo_coords": {"type": "Point", "coordinates": [78.2676, 30.0869]},
+      "best_seasons": ["february", "march", "april", "october", "november", "spring", "autumn"],
+      "climate_summary": {"spring": [15, 29, "low"], "monsoon": [24, 33, "high"], "autumn": [15, 28, "low"], "winter": [7, 21, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 20.0, "moderate": 42.0, "luxury": 130.0},
+      "connectivity_profile": {
+        "intl_airports": ["New Delhi (DEL)"],
+        "domestic_airports": ["Jolly Grant Airport (DED), Dehradun (~21 km)"],
+        "rail_stations": ["Yog Nagari Rishikesh (YNRK) / Haridwar Junction (HW)"],
+        "road_gateways": ["Delhi–Haridwar–Rishikesh highway (~5.5 hrs)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.88
+    },
+    {
+      "slug": "hampi-karnataka-india",
+      "name": "Hampi Vijayanagara Ruins",
+      "country": "India — Karnataka",
+      "region_type": "region",
+      "summary": "UNESCO boulder-strewn landscape housing centuries-old Vijayanagara temples, riverside coracle crossings, cycling paths, and sunset hills.",
+      "tags": ["heritage", "history", "backpacking", "cycling", "photography", "architecture", "quiet"],
+      "terrain_tags": ["boulder_plateau", "river_valley"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 450, "max": 620},
+      "recommended_days_range": {"min": 2, "max": 4},
+      "geo_coords": {"type": "Point", "coordinates": [76.46, 15.335]},
+      "best_seasons": ["october", "november", "december", "january", "february", "winter"],
+      "climate_summary": {"spring": [22, 36, "low"], "monsoon": [22, 30, "moderate"], "autumn": [20, 31, "low"], "winter": [16, 29, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 18.0, "moderate": 38.0, "luxury": 95.0},
+      "connectivity_profile": {
+        "intl_airports": ["Bengaluru (BLR)", "Hyderabad (HYD)"],
+        "domestic_airports": ["Jindal Vijaynagar Airport (VDY, ~35 km)", "Hubballi (HBX)"],
+        "rail_stations": ["Hosapete Junction (HPT, ~13 km)"],
+        "road_gateways": ["Overnight sleeper bus from Bengaluru (~7 hrs)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.87
+    },
+    {
+      "slug": "spiti-valley-india",
+      "name": "Spiti Valley High Altitude Loop",
+      "country": "India — Himachal Pradesh",
+      "region_type": "trek_corridor",
+      "summary": "Cold trans-Himalayan desert road & trek corridor linking cliffside Buddhist monasteries (Key, Tabo, Dhankar), Chandratal Lake, and high villages.",
+      "tags": ["mountains", "adventure", "road_trip", "himalayas", "culture", "photography", "offbeat"],
+      "terrain_tags": ["trans_himalayan", "cold_desert", "high_pass"],
+      "difficulty_level": "challenging",
+      "elevation_range_m": {"min": 3200, "max": 4590},
+      "recommended_days_range": {"min": 7, "max": 12},
+      "geo_coords": {"type": "Point", "coordinates": [78.0349, 32.2461]},
+      "route_waypoints": [
+        {"name": "Shimla", "coords": [77.1734, 31.1048], "elevation_m": 2200},
+        {"name": "Nako", "coords": [78.6279, 31.882], "elevation_m": 3625},
+        {"name": "Tabo Monastery", "coords": [78.3849, 32.0942], "elevation_m": 3280},
+        {"name": "Kaza", "coords": [78.0714, 32.2266], "elevation_m": 3800},
+        {"name": "Key Monastery", "coords": [78.0124, 32.2977], "elevation_m": 4166},
+        {"name": "Chandratal Lake", "coords": [77.6164, 32.4754], "elevation_m": 4250}
+      ],
+      "best_seasons": ["june", "july", "august", "september", "october", "summer"],
+      "climate_summary": {"spring": [-2, 11, "low"], "monsoon": [7, 21, "low"], "autumn": [0, 14, "low"], "winter": [-15, 0, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 30.0, "moderate": 58.0, "luxury": 120.0},
+      "connectivity_profile": {
+        "intl_airports": ["New Delhi (DEL)"],
+        "domestic_airports": ["Chandigarh (IXC)", "Shimla (SLV)", "Bhuntar Kullu (KUU)"],
+        "rail_stations": ["Kalka / Shimla Narrow Gauge"],
+        "road_gateways": ["Shimla–Kinnaur–Kaza all-season gradual acclimatization route", "Manali–Atal Tunnel–Kaza summer route"]
+      },
+      "permit_requirements": [
+        {"name": "Protected Area Permit (Non-Indian Nationals via Kinnaur)", "estimated_fee": 10.0, "currency_code": "USD", "authority": "District Magistrate Reckong Peo / Shimla", "notes": "Foreign passport holders require Inner Line / Protected Area Permit for Sumdo-Nako corridor."}
+      ],
+      "popularity_score": 0.85
+    },
+    {
+      "slug": "gokarna-karnataka-india",
+      "name": "Gokarna Coastal Trails",
+      "country": "India — Karnataka",
+      "region_type": "region",
+      "summary": "Laid-back Konkan coastline known for headland beach-hopping trails (Kudle, Om, Half Moon, Paradise), temples, and budget coastal cafes.",
+      "tags": ["beaches", "backpacking", "hiking", "nature", "quiet", "cuisine", "ocean"],
+      "terrain_tags": ["coastal_cliff", "sandy_coves"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 0, "max": 90},
+      "recommended_days_range": {"min": 2, "max": 5},
+      "geo_coords": {"type": "Point", "coordinates": [74.3188, 14.5479]},
+      "best_seasons": ["october", "november", "december", "january", "february", "march", "winter"],
+      "climate_summary": {"spring": [25, 34, "low"], "monsoon": [24, 29, "high"], "autumn": [22, 31, "moderate"], "winter": [20, 31, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 22.0, "moderate": 45.0, "luxury": 110.0},
+      "connectivity_profile": {
+        "intl_airports": ["Goa Dabolim (GOI) / Mopa (GOX)"],
+        "domestic_airports": ["Goa (~140 km)", "Hubballi (HBX)"],
+        "rail_stations": ["Gokarna Road (GOK)", "Ankola (ANKL)"],
+        "road_gateways": ["NH66 coastal highway from Goa/Mangaluru (~3.5 hrs from Goa)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.84
+    },
+    {
+      "slug": "kochi-munnar-india",
+      "name": "Fort Kochi & Munnar Hills",
+      "country": "India — Kerala",
+      "region_type": "region",
+      "summary": "Maritime spice port architecture and backwaters paired with emerald Western Ghats tea estates and misty shola forest trails.",
+      "tags": ["culture", "heritage", "cuisine", "nature", "mountains", "tea_gardens", "quiet"],
+      "terrain_tags": ["coastal_harbor", "western_ghats_hills"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 0, "max": 1800},
+      "recommended_days_range": {"min": 4, "max": 7},
+      "geo_coords": {"type": "Point", "coordinates": [76.2673, 9.9312]},
+      "best_seasons": ["october", "november", "december", "january", "february", "march", "winter"],
+      "climate_summary": {"spring": [22, 33, "moderate"], "monsoon": [21, 29, "high"], "autumn": [21, 30, "moderate"], "winter": [18, 30, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 26.0, "moderate": 55.0, "luxury": 155.0},
+      "connectivity_profile": {
+        "intl_airports": ["Cochin International Airport (COK)"],
+        "domestic_airports": ["Cochin (COK)"],
+        "rail_stations": ["Ernakulam Junction (ERS)"],
+        "road_gateways": ["Kochi to Munnar NH85 mountain road (~4 hrs)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.87
+    },
+    {
+      "slug": "ladakh-leh-markha-india",
+      "name": "Leh Ladakh & Markha Valley",
+      "country": "India — Ladakh",
+      "region_type": "trek_corridor",
+      "summary": "High-altitude Himalayan plateau combining monasteries, Pangong/Tso Moriri lakes, and homestay village trekking over Kongmaru La.",
+      "tags": ["mountains", "trekking", "himalayas", "culture", "adventure", "photography"],
+      "terrain_tags": ["high_altitude_desert", "mountain_pass"],
+      "difficulty_level": "challenging",
+      "elevation_range_m": {"min": 3100, "max": 5260},
+      "recommended_days_range": {"min": 7, "max": 14},
+      "geo_coords": {"type": "Point", "coordinates": [77.5771, 34.1526]},
+      "best_seasons": ["june", "july", "august", "september", "summer"],
+      "climate_summary": {"spring": [-1, 13, "low"], "monsoon": [8, 23, "low"], "autumn": [0, 15, "low"], "winter": [-16, 1, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 32.0, "moderate": 62.0, "luxury": 150.0},
+      "connectivity_profile": {
+        "intl_airports": ["New Delhi (DEL)"],
+        "domestic_airports": ["Kushok Bakula Rimpochee Airport (IXL), Leh"],
+        "rail_stations": [],
+        "road_gateways": ["Manali–Leh or Srinagar–Leh seasonal highways (summer–early autumn)"]
+      },
+      "permit_requirements": [
+        {"name": "Ladakh Inner Line / Environment Fee", "estimated_fee": 9.0, "currency_code": "USD", "authority": "LAHDC Leh", "notes": "Protected border zones require online/local permit registration."}
+      ],
+      "popularity_score": 0.92
+    },
+    {
+      "slug": "valley-of-flowers-india",
+      "name": "Valley of Flowers & Hemkund",
+      "country": "India — Uttarakhand",
+      "region_type": "trek_corridor",
+      "summary": "Seasonal monsoon UNESCO alpine meadow bursting with endemic Himalayan flora surrounded by snowy Garhwal peaks.",
+      "tags": ["trekking", "nature", "mountains", "himalayas", "photography", "eco"],
+      "terrain_tags": ["alpine_meadow", "glacial_valley"],
+      "difficulty_level": "moderate",
+      "elevation_range_m": {"min": 1830, "max": 4329},
+      "recommended_days_range": {"min": 5, "max": 8},
+      "geo_coords": {"type": "Point", "coordinates": [79.6056, 30.728]},
+      "best_seasons": ["july", "august", "september", "monsoon"],
+      "climate_summary": {"spring": [4, 15, "moderate"], "monsoon": [8, 17, "high"], "autumn": [3, 14, "low"], "winter": [-8, 4, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 24.0, "moderate": 46.0, "luxury": 95.0},
+      "connectivity_profile": {
+        "intl_airports": ["New Delhi (DEL)"],
+        "domestic_airports": ["Dehradun (DED, ~290 km)"],
+        "rail_stations": ["Rishikesh (YNRK) / Haridwar (HW)"],
+        "road_gateways": ["Rishikesh–Joshimath–Govindghat NH7 (~9-10 hrs)"]
+      },
+      "permit_requirements": [
+        {"name": "Valley of Flowers National Park Entry", "estimated_fee": 8.0, "currency_code": "USD", "authority": "Uttarakhand Forest Dept.", "notes": "Foreign & domestic tiered daily fee at Ghangaria checkpost."}
+      ],
+      "popularity_score": 0.85
+    },
+    {
+      "slug": "varanasi-ganges-india",
+      "name": "Varanasi & Sarnath Heritage",
+      "country": "India — Uttar Pradesh",
+      "region_type": "city",
+      "summary": "Ancient riverside city of sunrise Ganga ghats, classical music, street food heritage, and nearby Buddhist ruins of Sarnath.",
+      "tags": ["heritage", "culture", "spiritual", "cuisine", "history", "photography"],
+      "terrain_tags": ["riverfront", "historic_old_town"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 75, "max": 90},
+      "recommended_days_range": {"min": 2, "max": 4},
+      "geo_coords": {"type": "Point", "coordinates": [83.0104, 25.3176]},
+      "best_seasons": ["october", "november", "december", "january", "february", "march", "winter"],
+      "climate_summary": {"spring": [21, 37, "low"], "monsoon": [26, 34, "high"], "autumn": [19, 31, "low"], "winter": [10, 23, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 20.0, "moderate": 45.0, "luxury": 135.0},
+      "connectivity_profile": {
+        "intl_airports": ["Lal Bahadur Shastri International Airport (VNS)"],
+        "domestic_airports": ["Varanasi (VNS)"],
+        "rail_stations": ["Varanasi Junction (BSB) / Pt. Deen Dayal Upadhyaya (DDU)"],
+        "road_gateways": ["Purvanchal Expressway / NH19"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.87
+    },
+    {
+      "slug": "kyoto-japan",
+      "name": "Kyoto Cultural Sanctuary",
+      "country": "Japan — Kansai",
+      "region_type": "city",
+      "summary": "Imperial temples, Arashiyama bamboo groves, Philosopher's Path, traditional ryokans, and kaiseki/matcha culinary craft.",
+      "tags": ["heritage", "culture", "cuisine", "temples", "architecture", "photography", "quiet"],
+      "terrain_tags": ["urban", "forested_hills"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 40, "max": 350},
+      "recommended_days_range": {"min": 3, "max": 7},
+      "geo_coords": {"type": "Point", "coordinates": [135.7681, 35.0116]},
+      "best_seasons": ["march", "april", "october", "november", "spring", "autumn"],
+      "climate_summary": {"spring": [9, 20, "moderate"], "monsoon": [20, 29, "high"], "autumn": [10, 20, "low"], "winter": [2, 10, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 75.0, "moderate": 145.0, "luxury": 340.0},
+      "connectivity_profile": {
+        "intl_airports": ["Kansai International Airport (KIX)"],
+        "domestic_airports": ["Osaka Itami (ITM)"],
+        "rail_stations": ["Kyoto Station (Tokaido Shinkansen & Haruka Express)"],
+        "road_gateways": ["JR Haruka Express (~75 mins from KIX)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.96,
+      "seed_pois": [
+        {"name": "Fushimi Inari Taisha", "poi_type": "attraction", "coords": [135.7727, 34.9671], "indoor_flag": false},
+        {"name": "Kiyomizu-dera Temple", "poi_type": "attraction", "coords": [135.785, 34.9949], "indoor_flag": false},
+        {"name": "Nishiki Food Market", "poi_type": "cuisine_restaurant", "coords": [135.7649, 35.005], "indoor_flag": true}
+      ]
+    },
+    {
+      "slug": "tokyo-japan",
+      "name": "Tokyo Metropolis & Day Escapes",
+      "country": "Japan — Kanto",
+      "region_type": "city",
+      "summary": "Hyper-connected blend of historic Asakusa shrines, ramen alleys, contemporary museums, transit efficiency, and Mount Takao/Kamakura day trips.",
+      "tags": ["city", "cuisine", "nightlife", "culture", "shopping", "technology", "museums"],
+      "terrain_tags": ["urban", "bayfront"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 5, "max": 100},
+      "recommended_days_range": {"min": 4, "max": 8},
+      "geo_coords": {"type": "Point", "coordinates": [139.6917, 35.6895]},
+      "best_seasons": ["march", "april", "may", "october", "november", "spring", "autumn"],
+      "climate_summary": {"spring": [10, 19, "moderate"], "monsoon": [20, 28, "high"], "autumn": [12, 21, "moderate"], "winter": [3, 11, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 85.0, "moderate": 165.0, "luxury": 380.0},
+      "connectivity_profile": {
+        "intl_airports": ["Haneda Airport (HND)", "Narita International Airport (NRT)"],
+        "domestic_airports": ["Haneda (HND)"],
+        "rail_stations": ["Tokyo Station", "Shinjuku Station", "Shinagawa Station"],
+        "road_gateways": ["Narita Express / Keisei Skyliner / Tokyo Monorail"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.97
+    },
+    {
+      "slug": "chiang-mai-thailand",
+      "name": "Chiang Mai & Northern Highlands",
+      "country": "Thailand — Chiang Mai Province",
+      "region_type": "region",
+      "summary": "Budget backpacker and digital-nomad hub framed by walled Lanna temples, night food markets, Doi Inthanon trails, and ethical sanctuaries.",
+      "tags": ["backpacking", "cuisine", "culture", "nature", "budget", "temples", "mountains"],
+      "terrain_tags": ["valley_city", "forested_highlands"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 310, "max": 2565},
+      "recommended_days_range": {"min": 3, "max": 7},
+      "geo_coords": {"type": "Point", "coordinates": [98.9853, 18.7883]},
+      "best_seasons": ["november", "december", "january", "february", "winter"],
+      "climate_summary": {"spring": [21, 35, "low"], "monsoon": [24, 32, "high"], "autumn": [22, 31, "moderate"], "winter": [15, 29, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 28.0, "moderate": 55.0, "luxury": 140.0},
+      "connectivity_profile": {
+        "intl_airports": ["Chiang Mai International Airport (CNX)", "Bangkok Suvarnabhumi (BKK)"],
+        "domestic_airports": ["Chiang Mai (CNX)"],
+        "rail_stations": ["Chiang Mai Railway Station (overnight sleeper from Bangkok)"],
+        "road_gateways": ["Highway 11 / Red songthaew local transfers"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.91
+    },
+    {
+      "slug": "bali-ubud-indonesia",
+      "name": "Ubud & Central Bali",
+      "country": "Indonesia — Bali",
+      "region_type": "region",
+      "summary": "Terraced rice paddies, Hindu water temples, wellness retreats, culinary classes, and volcano sunrise treks on Mount Batur.",
+      "tags": ["nature", "wellness", "culture", "cuisine", "backpacking", "beaches", "quiet"],
+      "terrain_tags": ["tropical_highlands", "rice_terraces", "volcano"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 200, "max": 1717},
+      "recommended_days_range": {"min": 4, "max": 8},
+      "geo_coords": {"type": "Point", "coordinates": [115.2625, -8.5069]},
+      "best_seasons": ["may", "june", "july", "august", "september", "dry_season"],
+      "climate_summary": {"spring": [23, 30, "moderate"], "monsoon": [23, 29, "high"], "autumn": [23, 30, "low"], "winter": [23, 29, "high"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 32.0, "moderate": 68.0, "luxury": 195.0},
+      "connectivity_profile": {
+        "intl_airports": ["Ngurah Rai International Airport (DPS), Denpasar"],
+        "domestic_airports": ["Denpasar (DPS)"],
+        "rail_stations": [],
+        "road_gateways": ["Private taxi/scooter transfer DPS -> Ubud (~1.5 hrs)"]
+      },
+      "permit_requirements": [
+        {"name": "Indonesia Visa on Arrival & Bali Tourism Levy", "estimated_fee": 45.0, "currency_code": "USD", "authority": "Indonesian Immigration / Bali Govt", "notes": "Approx. IDR 500k VOA + IDR 150k Bali tourist levy for eligible passports."}
+      ],
+      "popularity_score": 0.93
+    },
+    {
+      "slug": "cusco-inca-trail-peru",
+      "name": "Cusco & Sacred Valley / Machu Picchu",
+      "country": "Peru — Cusco Region",
+      "region_type": "trek_corridor",
+      "summary": "Andean imperial capital, acclimatization hikes in the Sacred Valley, and high-altitude cloud forest trekking to Machu Picchu.",
+      "tags": ["trekking", "heritage", "mountains", "history", "adventure", "backpacking", "culture"],
+      "terrain_tags": ["andean_highlands", "cloud_forest", "mountain_pass"],
+      "difficulty_level": "challenging",
+      "elevation_range_m": {"min": 2040, "max": 4215},
+      "recommended_days_range": {"min": 6, "max": 11},
+      "geo_coords": {"type": "Point", "coordinates": [-71.9675, -13.5319]},
+      "route_waypoints": [
+        {"name": "Cusco", "coords": [-71.9675, -13.5319], "elevation_m": 3399},
+        {"name": "Ollantaytambo (Sacred Valley)", "coords": [-72.2631, -13.2584], "elevation_m": 2792},
+        {"name": "Dead Woman's Pass (Warmiwañusqa)", "coords": [-72.473, -13.226], "elevation_m": 4215},
+        {"name": "Machu Picchu Citadel", "coords": [-72.545, -13.1631], "elevation_m": 2430}
+      ],
+      "best_seasons": ["may", "june", "july", "august", "september", "dry_season"],
+      "climate_summary": {"spring": [6, 19, "moderate"], "monsoon": [7, 18, "high"], "autumn": [4, 19, "low"], "winter": [2, 19, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 55.0, "moderate": 110.0, "luxury": 260.0},
+      "connectivity_profile": {
+        "intl_airports": ["Jorge Chávez International Airport (LIM), Lima"],
+        "domestic_airports": ["Alejandro Velasco Astete International (CUZ), Cusco"],
+        "rail_stations": ["Ollantaytambo & Poroy Rail Stations (PeruRail / Inca Rail)"],
+        "road_gateways": ["Bus/colectivo Cusco -> Ollantaytambo (~1.5-2 hrs)"]
+      },
+      "permit_requirements": [
+        {"name": "Inca Trail Permit & Machu Picchu Circuit Ticket", "estimated_fee": 45.0, "currency_code": "USD", "authority": "Ministry of Culture Peru", "notes": "Classic Inca Trail permits require licensed operator months ahead; Salkantay/train alternatives available."}
+      ],
+      "popularity_score": 0.95
+    },
+    {
+      "slug": "torres-del-paine-chile",
+      "name": "Torres del Paine W/O Circuit",
+      "country": "Chile — Patagonia",
+      "region_type": "trek_corridor",
+      "summary": "Iconic sub-polar Patagonian granite towers, turquoise glacial lakes, strong southern winds, and multi-day refugio or tent backpacking.",
+      "tags": ["trekking", "mountains", "nature", "adventure", "backpacking", "photography"],
+      "terrain_tags": ["patagonian_steppe", "granite_massif", "glacier"],
+      "difficulty_level": "challenging",
+      "elevation_range_m": {"min": 100, "max": 1240},
+      "recommended_days_range": {"min": 5, "max": 10},
+      "geo_coords": {"type": "Point", "coordinates": [-73.014, -50.942]},
+      "best_seasons": ["november", "december", "january", "february", "march", "summer"],
+      "climate_summary": {"spring": [2, 11, "moderate"], "monsoon": [4, 14, "moderate"], "autumn": [1, 9, "moderate"], "winter": [-4, 4, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 75.0, "moderate": 160.0, "luxury": 380.0},
+      "connectivity_profile": {
+        "intl_airports": ["Arturo Merino Benítez (SCL), Santiago"],
+        "domestic_airports": ["Puerto Natales (PNT)", "Punta Arenas (PUQ)"],
+        "rail_stations": [],
+        "road_gateways": ["Bus Puerto Natales -> Laguna Amarga park entrance (~2 hrs)"]
+      },
+      "permit_requirements": [
+        {"name": "CONAF Park Pass & Mandatory Campsite/Refugio Reservations", "estimated_fee": 49.0, "currency_code": "USD", "authority": "CONAF Chile", "notes": "Campsites must be pre-booked for multi-day treks."}
+      ],
+      "popularity_score": 0.92
+    },
+    {
+      "slug": "tour-du-mont-blanc-europe",
+      "name": "Tour du Mont Blanc",
+      "country": "France / Italy / Switzerland",
+      "region_type": "trek_corridor",
+      "summary": "Classic 170 km Alpine loop circling Mont Blanc through alpine cols, glacier valleys, Chamonix, Courmayeur, and Swiss refuges.",
+      "tags": ["trekking", "mountains", "adventure", "backpacking", "nature", "cuisine", "europe"],
+      "terrain_tags": ["alpine", "high_col", "valley"],
+      "difficulty_level": "challenging",
+      "elevation_range_m": {"min": 1000, "max": 2665},
+      "recommended_days_range": {"min": 8, "max": 12},
+      "geo_coords": {"type": "Point", "coordinates": [6.8694, 45.9237]},
+      "best_seasons": ["june", "july", "august", "september", "summer"],
+      "climate_summary": {"spring": [3, 14, "moderate"], "monsoon": [9, 21, "moderate"], "autumn": [3, 14, "moderate"], "winter": [-7, 2, "high"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 85.0, "moderate": 155.0, "luxury": 320.0},
+      "connectivity_profile": {
+        "intl_airports": ["Geneva Airport (GVA)"],
+        "domestic_airports": ["Lyon (LYS)"],
+        "rail_stations": ["Chamonix-Mont-Blanc Station (SNCF)"],
+        "road_gateways": ["Shuttle bus GVA -> Chamonix (~1.5 hrs via A40)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.93
+    },
+    {
+      "slug": "lisbon-portugal",
+      "name": "Lisbon & Sintra Coast",
+      "country": "Portugal — Lisbon Region",
+      "region_type": "city",
+      "summary": "Sunlit tiled hills, historic yellow trams, Atlantic viewpoints, pastelaria cafes, and fairytale cliffside palaces in nearby Sintra.",
+      "tags": ["city", "heritage", "cuisine", "architecture", "coastal", "culture", "budget_europe"],
+      "terrain_tags": ["coastal_hills", "urban"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 0, "max": 150},
+      "recommended_days_range": {"min": 3, "max": 6},
+      "geo_coords": {"type": "Point", "coordinates": [-9.1393, 38.7223]},
+      "best_seasons": ["april", "may", "june", "september", "october", "spring", "autumn"],
+      "climate_summary": {"spring": [13, 21, "low"], "monsoon": [17, 27, "low"], "autumn": [14, 22, "moderate"], "winter": [9, 15, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 65.0, "moderate": 130.0, "luxury": 280.0},
+      "connectivity_profile": {
+        "intl_airports": ["Humberto Delgado Airport (LIS), Lisbon"],
+        "domestic_airports": ["Lisbon (LIS)"],
+        "rail_stations": ["Santa Apolónia", "Oriente", "Rossio (Sintra line)"],
+        "road_gateways": ["Lisbon Metro Aeroporto red line into city (~25 mins)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.91
+    },
+    {
+      "slug": "prague-czechia",
+      "name": "Prague Old Town & Castles",
+      "country": "Czech Republic — Bohemia",
+      "region_type": "city",
+      "summary": "Gothic and Baroque spires across the Vltava River, Charles Bridge dawn walks, medieval castle complexes, and walkable cafes.",
+      "tags": ["city", "heritage", "architecture", "history", "culture", "budget_europe", "museums"],
+      "terrain_tags": ["urban", "riverfront"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 180, "max": 320},
+      "recommended_days_range": {"min": 3, "max": 5},
+      "geo_coords": {"type": "Point", "coordinates": [14.4378, 50.0755]},
+      "best_seasons": ["april", "may", "september", "october", "spring", "autumn"],
+      "climate_summary": {"spring": [6, 16, "low"], "monsoon": [14, 24, "moderate"], "autumn": [6, 15, "low"], "winter": [-2, 4, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 60.0, "moderate": 120.0, "luxury": 260.0},
+      "connectivity_profile": {
+        "intl_airports": ["Václav Havel Airport Prague (PRG)"],
+        "domestic_airports": [],
+        "rail_stations": ["Praha hlavní nádraží (Main Station)"],
+        "road_gateways": ["Airport Express / Bus 119 + Metro A (~35 mins)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.89
+    },
+    {
+      "slug": "lauterbrunnen-swiss-alps",
+      "name": "Lauterbrunnen & Jungfrau Alps",
+      "country": "Switzerland — Bernese Oberland",
+      "region_type": "region",
+      "summary": "Glacial U-shaped valley framed by 72 waterfalls, alpine cogwheel trains, panoramic ridge hikes from Mürren and Wengen, and high alpine peaks.",
+      "tags": ["mountains", "nature", "hiking", "scenic_rail", "photography", "quiet"],
+      "terrain_tags": ["alpine_valley", "glacier_peaks"],
+      "difficulty_level": "moderate",
+      "elevation_range_m": {"min": 795, "max": 3454},
+      "recommended_days_range": {"min": 3, "max": 6},
+      "geo_coords": {"type": "Point", "coordinates": [7.9091, 46.5935]},
+      "best_seasons": ["june", "july", "august", "september", "summer"],
+      "climate_summary": {"spring": [3, 14, "moderate"], "monsoon": [9, 20, "moderate"], "autumn": [3, 13, "moderate"], "winter": [-6, 3, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 125.0, "moderate": 230.0, "luxury": 480.0},
+      "connectivity_profile": {
+        "intl_airports": ["Zurich (ZRH)", "Geneva (GVA)"],
+        "domestic_airports": ["Bern (BRN)"],
+        "rail_stations": ["Interlaken Ost", "Lauterbrunnen SBB / BOB Station"],
+        "road_gateways": ["SBB scenic rail from Zurich via Bern & Interlaken (~2.5 hrs)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.94
+    },
+    {
+      "slug": "iceland-ring-road",
+      "name": "Iceland South Coast & Ring Road",
+      "country": "Iceland",
+      "region_type": "region",
+      "summary": "Volcanic black sand beaches, geothermal lagoons, thunderous waterfalls, glacier tongues, and northern lights in sub-arctic landscapes.",
+      "tags": ["nature", "road_trip", "adventure", "photography", "offbeat", "mountains"],
+      "terrain_tags": ["volcanic", "glacier", "coastal_cliffs"],
+      "difficulty_level": "moderate",
+      "elevation_range_m": {"min": 0, "max": 900},
+      "recommended_days_range": {"min": 6, "max": 12},
+      "geo_coords": {"type": "Point", "coordinates": [-21.9426, 64.1466]},
+      "best_seasons": ["june", "july", "august", "september", "february", "march"],
+      "climate_summary": {"spring": [1, 7, "moderate"], "monsoon": [7, 14, "moderate"], "autumn": [2, 8, "high"], "winter": [-3, 3, "high"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 115.0, "moderate": 220.0, "luxury": 450.0},
+      "connectivity_profile": {
+        "intl_airports": ["Keflavík International Airport (KEF)"],
+        "domestic_airports": ["Reykjavík Domestic (RKV)", "Akureyri (AEY)"],
+        "rail_stations": [],
+        "road_gateways": ["Route 1 Ring Road campervan / 4WD rental (~45 mins KEF to Reykjavík)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.93
+    },
+    {
+      "slug": "marrakech-atlas-morocco",
+      "name": "Marrakech & High Atlas Foothills",
+      "country": "Morocco",
+      "region_type": "region",
+      "summary": "Vibrant medina souks, riad courtyards, Moroccan spice cuisine, and nearby Imlil valley day hikes in the High Atlas mountains.",
+      "tags": ["culture", "heritage", "cuisine", "mountains", "backpacking", "shopping", "architecture"],
+      "terrain_tags": ["arid_medina", "atlas_foothills"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 460, "max": 1800},
+      "recommended_days_range": {"min": 3, "max": 7},
+      "geo_coords": {"type": "Point", "coordinates": [-7.9811, 31.6295]},
+      "best_seasons": ["march", "april", "may", "october", "november", "spring", "autumn"],
+      "climate_summary": {"spring": [13, 27, "low"], "monsoon": [20, 37, "low"], "autumn": [14, 28, "low"], "winter": [7, 20, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 38.0, "moderate": 85.0, "luxury": 240.0},
+      "connectivity_profile": {
+        "intl_airports": ["Marrakesh Menara Airport (RAK)"],
+        "domestic_airports": ["Casablanca (CMN)"],
+        "rail_stations": ["Marrakech ONCF Railway Station"],
+        "road_gateways": ["Grand taxi Marrakech -> Imlil Atlas trailhead (~1.5 hrs)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.89
+    },
+    {
+      "slug": "hanoi-ha-giang-vietnam",
+      "name": "Hanoi & Northern Ha Giang Highlands",
+      "country": "Vietnam — Northern Region",
+      "region_type": "region",
+      "summary": "Bustling Old Quarter street food culture paired with dramatic limestone karst mountain passes and ethnic minority homestays.",
+      "tags": ["backpacking", "cuisine", "mountains", "adventure", "culture", "budget", "road_trip"],
+      "terrain_tags": ["urban", "limestone_karst", "mountain_passes"],
+      "difficulty_level": "moderate",
+      "elevation_range_m": {"min": 15, "max": 1600},
+      "recommended_days_range": {"min": 5, "max": 9},
+      "geo_coords": {"type": "Point", "coordinates": [105.8342, 21.0278]},
+      "best_seasons": ["march", "april", "september", "october", "november", "autumn", "spring"],
+      "climate_summary": {"spring": [18, 25, "moderate"], "monsoon": [25, 33, "high"], "autumn": [20, 29, "low"], "winter": [14, 21, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 24.0, "moderate": 48.0, "luxury": 130.0},
+      "connectivity_profile": {
+        "intl_airports": ["Noi Bai International Airport (HAN), Hanoi"],
+        "domestic_airports": ["Hanoi (HAN)"],
+        "rail_stations": ["Hanoi Railway Station"],
+        "road_gateways": ["Sleeper bus Hanoi -> Ha Giang (~6.5 hrs)"]
+      },
+      "permit_requirements": [
+        {"name": "Vietnam E-Visa & Ha Giang Border Area Permit", "estimated_fee": 35.0, "currency_code": "USD", "authority": "Vietnam Immigration", "notes": "Foreign travelers entering northern border districts obtain local border permit (~$10) in Ha Giang."}
+      ],
+      "popularity_score": 0.9
+    },
+    {
+      "slug": "queenstown-milford-nz",
+      "name": "Queenstown & Fiordland Trails",
+      "country": "New Zealand — South Island",
+      "region_type": "region",
+      "summary": "Southern Alps lakefront base for day hikes, Routeburn/Milford fjord scenery, alpine Gondola vistas, and multi-day Great Walks.",
+      "tags": ["mountains", "trekking", "nature", "adventure", "photography", "road_trip"],
+      "terrain_tags": ["southern_alps", "glacial_lakes", "fiord"],
+      "difficulty_level": "moderate",
+      "elevation_range_m": {"min": 0, "max": 1600},
+      "recommended_days_range": {"min": 4, "max": 9},
+      "geo_coords": {"type": "Point", "coordinates": [168.6626, -45.0312]},
+      "best_seasons": ["december", "january", "february", "march", "summer", "autumn"],
+      "climate_summary": {"spring": [4, 15, "moderate"], "monsoon": [9, 21, "low"], "autumn": [4, 15, "moderate"], "winter": [-1, 8, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 85.0, "moderate": 165.0, "luxury": 360.0},
+      "connectivity_profile": {
+        "intl_airports": ["Queenstown Airport (ZQN)", "Auckland (AKL)", "Christchurch (CHC)"],
+        "domestic_airports": ["Queenstown (ZQN)"],
+        "rail_stations": [],
+        "road_gateways": ["State Highway 6 / Milford Road (~4 hrs to Milford Sound)"]
+      },
+      "permit_requirements": [
+        {"name": "DOC Great Walk Hut Pass (if doing overnight huts)", "estimated_fee": 65.0, "currency_code": "USD", "authority": "Department of Conservation NZ", "notes": "Hut bookings open seasonally for Milford/Routeburn."}
+      ],
+      "popularity_score": 0.91
+    },
+    {
+      "slug": "luang-prabang-laos",
+      "name": "Luang Prabang Heritage & Waterfalls",
+      "country": "Laos — Luang Prabang Province",
+      "region_type": "city",
+      "summary": "Peaceful Mekong-peninsula UNESCO town with saffron alms processions, Kuang Si turquoise cascades, and slow riverfront cafes.",
+      "tags": ["quiet", "heritage", "culture", "nature", "cuisine", "backpacking", "budget"],
+      "terrain_tags": ["river_peninsula", "forested_waterfalls"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 290, "max": 700},
+      "recommended_days_range": {"min": 3, "max": 5},
+      "geo_coords": {"type": "Point", "coordinates": [102.135, 19.8856]},
+      "best_seasons": ["november", "december", "january", "february", "winter"],
+      "climate_summary": {"spring": [21, 34, "moderate"], "monsoon": [24, 32, "high"], "autumn": [20, 30, "moderate"], "winter": [14, 28, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 24.0, "moderate": 52.0, "luxury": 145.0},
+      "connectivity_profile": {
+        "intl_airports": ["Luang Prabang International Airport (LPQ)"],
+        "domestic_airports": ["Luang Prabang (LPQ)"],
+        "rail_stations": ["Luang Prabang Laos-China Railway Station"],
+        "road_gateways": ["High-speed rail from Vientiane (~2 hrs)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.83
+    },
+    {
+      "slug": "banff-jasper-canada",
+      "name": "Banff & Icefields Parkway",
+      "country": "Canada — Alberta",
+      "region_type": "region",
+      "summary": "Turquoise glacial lakes, Canadian Rockies alpine passes, grizzly/elk wildlife corridors, and backcountry trails along the Icefields Parkway.",
+      "tags": ["mountains", "nature", "hiking", "road_trip", "wildlife", "photography"],
+      "terrain_tags": ["rocky_mountains", "glacial_lakes", "alpine_forest"],
+      "difficulty_level": "moderate",
+      "elevation_range_m": {"min": 1350, "max": 2600},
+      "recommended_days_range": {"min": 4, "max": 8},
+      "geo_coords": {"type": "Point", "coordinates": [-115.5708, 51.1784]},
+      "best_seasons": ["june", "july", "august", "september", "summer"],
+      "climate_summary": {"spring": [-1, 12, "low"], "monsoon": [7, 22, "low"], "autumn": [-2, 11, "low"], "winter": [-14, -2, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 80.0, "moderate": 175.0, "luxury": 380.0},
+      "connectivity_profile": {
+        "intl_airports": ["Calgary International Airport (YYC)"],
+        "domestic_airports": ["Calgary (YYC)"],
+        "rail_stations": ["Banff Station (seasonal scenic trains)"],
+        "road_gateways": ["Trans-Canada Hwy 1 shuttle / car from Calgary (~1.5 hrs)"]
+      },
+      "permit_requirements": [
+        {"name": "Parks Canada Discovery Pass", "estimated_fee": 9.0, "currency_code": "USD", "authority": "Parks Canada", "notes": "Daily park pass required per adult/vehicle."}
+      ],
+      "popularity_score": 0.92
+    },
+    {
+      "slug": "santorini-cyclades-greece",
+      "name": "Santorini & Aegean Caldera",
+      "country": "Greece — Cyclades",
+      "region_type": "island",
+      "summary": "Whitewashed cliffside villages overlooking a volcanic caldera, coastal ridge hikes from Fira to Oia, and Mediterranean cuisine.",
+      "tags": ["beaches", "island", "coastal", "photography", "cuisine", "culture", "romantic"],
+      "terrain_tags": ["volcanic_caldera", "coastal_cliffs"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 0, "max": 360},
+      "recommended_days_range": {"min": 3, "max": 5},
+      "geo_coords": {"type": "Point", "coordinates": [25.4615, 36.3932]},
+      "best_seasons": ["may", "june", "september", "october", "spring", "autumn"],
+      "climate_summary": {"spring": [15, 22, "low"], "monsoon": [23, 30, "low"], "autumn": [17, 24, "low"], "winter": [10, 15, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 85.0, "moderate": 185.0, "luxury": 450.0},
+      "connectivity_profile": {
+        "intl_airports": ["Santorini National Airport (JTR)", "Athens (ATH)"],
+        "domestic_airports": ["Santorini (JTR)"],
+        "rail_stations": [],
+        "road_gateways": ["High-speed ferry from Piraeus Port, Athens (~5 hrs)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.9
+    },
+    {
+      "slug": "petra-wadi-rum-jordan",
+      "name": "Petra & Wadi Rum Desert",
+      "country": "Jordan",
+      "region_type": "region",
+      "summary": "Rose-red Nabataean canyon city paired with red sandstone desert camps, Bedouin hospitality, and star-filled night skies.",
+      "tags": ["heritage", "history", "desert", "adventure", "photography", "culture", "hiking"],
+      "terrain_tags": ["sandstone_canyon", "desert_dunes"],
+      "difficulty_level": "moderate",
+      "elevation_range_m": {"min": 750, "max": 1150},
+      "recommended_days_range": {"min": 3, "max": 6},
+      "geo_coords": {"type": "Point", "coordinates": [35.4444, 30.3285]},
+      "best_seasons": ["march", "april", "may", "october", "november", "spring", "autumn"],
+      "climate_summary": {"spring": [12, 26, "low"], "monsoon": [19, 34, "low"], "autumn": [13, 27, "low"], "winter": [4, 15, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 60.0, "moderate": 120.0, "luxury": 270.0},
+      "connectivity_profile": {
+        "intl_airports": ["Queen Alia International Airport (AMM), Amman"],
+        "domestic_airports": ["King Hussein International (AQJ), Aqaba"],
+        "rail_stations": [],
+        "road_gateways": ["JETT tourist bus or rental car Amman -> Wadi Musa (~3.5 hrs)"]
+      },
+      "permit_requirements": [
+        {"name": "Jordan Pass (covers Visa + Petra & Wadi Rum entry)", "estimated_fee": 99.0, "currency_code": "USD", "authority": "Jordan Tourism Board", "notes": "Bundled pass saves visa and 1-to-3 day Petra fees when staying >= 3 nights."}
+      ],
+      "popularity_score": 0.89
+    },
+    {
+      "slug": "ziro-valley-arunachal-india",
+      "name": "Ziro Valley Bamboo Highlands",
+      "country": "India — Arunachal Pradesh",
+      "region_type": "region",
+      "summary": "Misty Eastern Himalayan plateau home to Apatani wet-rice villages, pine groves, folk music culture, and quiet offbeat homestays.",
+      "tags": ["offbeat", "quiet", "culture", "nature", "mountains", "eco", "backpacking"],
+      "terrain_tags": ["eastern_himalayas", "bamboo_forest", "plateau"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 1500, "max": 2400},
+      "recommended_days_range": {"min": 3, "max": 6},
+      "geo_coords": {"type": "Point", "coordinates": [93.829, 27.545]},
+      "best_seasons": ["march", "april", "may", "september", "october", "november"],
+      "climate_summary": {"spring": [11, 22, "moderate"], "monsoon": [18, 26, "high"], "autumn": [12, 23, "low"], "winter": [3, 15, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 24.0, "moderate": 48.0, "luxury": 95.0},
+      "connectivity_profile": {
+        "intl_airports": ["Lokpriya Gopinath Bordoloi (GAU), Guwahati"],
+        "domestic_airports": ["Donyi Polo Airport (HGI), Itanagar/Hollongi"],
+        "rail_stations": ["Naharlagun Railway Station (NHLN)"],
+        "road_gateways": ["Shared sumo/taxi from Naharlagun or Itanagar (~3.5 hrs)"]
+      },
+      "permit_requirements": [
+        {"name": "ILP (Domestic) / PAP (Foreign Nationals)", "estimated_fee": 2.0, "currency_code": "USD", "authority": "Govt of Arunachal Pradesh", "notes": "Mandatory Inner Line Permit for Indian visitors and Protected Area Permit for foreign travelers."}
+      ],
+      "popularity_score": 0.76
+    },
+    {
+      "slug": "everest-base-camp-nepal",
+      "name": "Everest Base Camp & Khumbu",
+      "country": "Nepal — Solukhumbu",
+      "region_type": "trek_corridor",
+      "summary": "Iconic Sherpa heartland trek following glacial valleys from Lukla and Namche Bazaar through Tengboche Monastery up to Kala Patthar and Everest Base Camp.",
+      "tags": ["trekking", "mountains", "himalayas", "backpacking", "adventure", "culture"],
+      "terrain_tags": ["himalayan", "glacier_moraine", "alpine_trail"],
+      "difficulty_level": "strenuous",
+      "elevation_range_m": {"min": 2610, "max": 5545},
+      "recommended_days_range": {"min": 11, "max": 16},
+      "geo_coords": {"type": "Point", "coordinates": [86.8528, 28.0026]},
+      "route_waypoints": [
+        {"name": "Lukla Airport", "coords": [86.7297, 27.6869], "elevation_m": 2860},
+        {"name": "Namche Bazaar", "coords": [86.714, 27.8069], "elevation_m": 3440},
+        {"name": "Tengboche Monastery", "coords": [86.7639, 27.8364], "elevation_m": 3867},
+        {"name": "Dingboche", "coords": [86.832, 27.8919], "elevation_m": 4410},
+        {"name": "Gorak Shep & EBC", "coords": [86.8286, 27.9806], "elevation_m": 5364}
+      ],
+      "best_seasons": ["october", "november", "march", "april", "may", "autumn", "spring"],
+      "climate_summary": {"spring": [-4, 10, "low"], "monsoon": [5, 16, "high"], "autumn": [-5, 9, "low"], "winter": [-14, 3, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 38.0, "moderate": 70.0, "luxury": 180.0},
+      "connectivity_profile": {
+        "intl_airports": ["Tribhuvan International Airport (KTM), Kathmandu"],
+        "domestic_airports": ["Tenzing-Hillary Airport (LUA), Lukla (often routed via Ramechhap in peak season)"],
+        "rail_stations": [],
+        "road_gateways": ["Kathmandu/Ramechhap flight to Lukla or jeep to Salleri/Tham Danda trailhead"]
+      },
+      "permit_requirements": [
+        {"name": "Sagarmatha National Park + Khumbu Pasang Lhamu Rural Municipality Permits", "estimated_fee": 38.0, "currency_code": "USD", "authority": "DNPWC & Khumbu Municipality", "notes": "Approx. NPR 3,000 + NPR 2,000 combined."}
+      ],
+      "popularity_score": 0.96
+    },
+    {
+      "slug": "edinburgh-highlands-scotland",
+      "name": "Edinburgh & Scottish Highlands",
+      "country": "United Kingdom — Scotland",
+      "region_type": "region",
+      "summary": "Gothic Old Town alleyways and castle crags paired with Glencoe mountain passes, lochs, distilleries, and Isle of Skye hiking.",
+      "tags": ["heritage", "history", "mountains", "nature", "road_trip", "culture", "hiking"],
+      "terrain_tags": ["historic_city", "highland_glens", "coastal_cliffs"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 0, "max": 1150},
+      "recommended_days_range": {"min": 4, "max": 8},
+      "geo_coords": {"type": "Point", "coordinates": [-3.1883, 55.9533]},
+      "best_seasons": ["may", "june", "july", "august", "september", "summer"],
+      "climate_summary": {"spring": [5, 13, "moderate"], "monsoon": [11, 19, "moderate"], "autumn": [6, 13, "moderate"], "winter": [1, 7, "moderate"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 85.0, "moderate": 175.0, "luxury": 390.0},
+      "connectivity_profile": {
+        "intl_airports": ["Edinburgh Airport (EDI)"],
+        "domestic_airports": ["Inverness (INV)"],
+        "rail_stations": ["Edinburgh Waverley Station (ScotRail / LNER)"],
+        "road_gateways": ["ScotRail West Highland Line / A82 Glencoe scenic drive"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.9
+    },
+    {
+      "slug": "oaxaca-mexico",
+      "name": "Oaxaca City & Sierra Norte",
+      "country": "Mexico — Oaxaca",
+      "region_type": "region",
+      "summary": "Culinary heartland of Mexico celebrated for mole traditions, Zapotec ruins at Monte Albán, artisanal crafts, and misty community forest trails.",
+      "tags": ["cuisine", "culture", "heritage", "backpacking", "eco", "hiking", "markets"],
+      "terrain_tags": ["highland_valley", "cloud_forest"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 1550, "max": 3000},
+      "recommended_days_range": {"min": 4, "max": 7},
+      "geo_coords": {"type": "Point", "coordinates": [-96.7266, 17.0732]},
+      "best_seasons": ["october", "november", "december", "january", "february", "march", "winter"],
+      "climate_summary": {"spring": [13, 29, "low"], "monsoon": [15, 27, "high"], "autumn": [12, 26, "moderate"], "winter": [9, 25, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 38.0, "moderate": 80.0, "luxury": 210.0},
+      "connectivity_profile": {
+        "intl_airports": ["Mexico City (MEX)", "Oaxaca Xoxocotlán (OAX)"],
+        "domestic_airports": ["Oaxaca (OAX)"],
+        "rail_stations": [],
+        "road_gateways": ["ADO overnight coach Mexico City -> Oaxaca (~6.5 hrs)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.89
+    },
+    {
+      "slug": "seoul-south-korea",
+      "name": "Seoul Palaces & Bukhansan",
+      "country": "South Korea",
+      "region_type": "city",
+      "summary": "Joseon royal palaces and hanok lanes coexisting with late-night street food markets, DMZ heritage, and granite mountain day hikes inside city limits.",
+      "tags": ["city", "cuisine", "culture", "heritage", "hiking", "shopping", "nightlife"],
+      "terrain_tags": ["urban", "granite_peaks"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 20, "max": 836},
+      "recommended_days_range": {"min": 4, "max": 7},
+      "geo_coords": {"type": "Point", "coordinates": [126.978, 37.5665]},
+      "best_seasons": ["april", "may", "september", "october", "november", "spring", "autumn"],
+      "climate_summary": {"spring": [8, 18, "low"], "monsoon": [21, 29, "high"], "autumn": [9, 19, "low"], "winter": [-5, 4, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 65.0, "moderate": 130.0, "luxury": 310.0},
+      "connectivity_profile": {
+        "intl_airports": ["Incheon International Airport (ICN)"],
+        "domestic_airports": ["Gimpo Airport (GMP)"],
+        "rail_stations": ["Seoul Station (AREX Express & KTX high-speed rail)"],
+        "road_gateways": ["AREX Express ICN -> Seoul Station (~43 mins)"]
+      },
+      "permit_requirements": [],
+      "popularity_score": 0.92
+    },
+    {
+      "slug": "zanzibar-stone-town-tanzania",
+      "name": "Zanzibar Stone Town & Spice Coast",
+      "country": "Tanzania — Zanzibar",
+      "region_type": "island",
+      "summary": "Swahili-Arab UNESCO coral-stone alleys, spice farms, turquoise Indian Ocean reefs, dhow sails, and laid-back east coast beaches.",
+      "tags": ["beaches", "island", "heritage", "culture", "cuisine", "ocean", "quiet"],
+      "terrain_tags": ["coral_island", "coastal_reef"],
+      "difficulty_level": "easy",
+      "elevation_range_m": {"min": 0, "max": 120},
+      "recommended_days_range": {"min": 4, "max": 7},
+      "geo_coords": {"type": "Point", "coordinates": [39.1921, -6.1659]},
+      "best_seasons": ["june", "july", "august", "september", "december", "january", "february"],
+      "climate_summary": {"spring": [24, 31, "high"], "monsoon": [21, 28, "low"], "autumn": [22, 30, "moderate"], "winter": [24, 32, "low"]},
+      "baseline_daily_costs": {"currency_code": "USD", "budget": 45.0, "moderate": 110.0, "luxury": 320.0},
+      "connectivity_profile": {
+        "intl_airports": ["Abeid Amani Karume International (ZNZ)", "Julius Nyerere (DAR), Dar es Salaam"],
+        "domestic_airports": ["Zanzibar (ZNZ)"],
+        "rail_stations": [],
+        "road_gateways": ["Azam Marine high-speed ferry Dar es Salaam -> Stone Town (~2 hrs)"]
+      },
+      "permit_requirements": [
+        {"name": "Zanzibar Mandatory Inbound Travel Insurance & Visa", "estimated_fee": 94.0, "currency_code": "USD", "authority": "Tanzania Immigration / ZIC", "notes": "Verify Zanzibar visitor insurance requirement and Tanzania visa fee before arrival."}
+      ],
+      "popularity_score": 0.88
+    }
+  ]
+}

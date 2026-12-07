@@ -1,0 +1,4 @@
+# Optional Deep Learning Extension (Not required for MVP base startup)
+# Install explicitly only when experimenting with neural re-ranking:
+#   pip install -r requirements/ml-optional.txt
+tensorflow>=2.16.1,<3.0.0

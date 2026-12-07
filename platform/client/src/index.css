@@ -1,0 +1,117 @@
+@import './styles/typography.css';
+@import './styles/intelliwander-style.css';
+@import 'leaflet/dist/leaflet.css';
+@import 'tailwindcss';
+
+@theme {
+  --color-theme-bg: var(--color-bg);
+  --color-theme-text: var(--color-text);
+  --color-theme-accent: var(--color-accent);
+  --color-theme-subtle: var(--color-subtle);
+  --color-theme-surface: var(--color-surface);
+  --color-theme-elevated: var(--color-elevated);
+  --color-theme-border: var(--color-border);
+
+  --color-status-verified: var(--color-verified);
+  --color-status-estimated: var(--color-estimated);
+  --color-status-assumed: var(--color-assumed);
+
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+  --font-serif: var(--font-serif-accent);
+  --font-mono: var(--font-mono);
+}
+
+@layer base {
+  /* 1. Expedition Light — Field journal warm ivory, crisp white cards & pine teal */
+  :root,
+  :root[data-theme='expedition-light'] {
+    --color-bg: #f8f7f3;
+    --color-text: #182128;
+    --color-accent: #0f766e;
+    --color-subtle: #505d69;
+    --color-surface: #efede6;
+    --color-elevated: #ffffff;
+    --color-border: #dcd7cb;
+    --color-verified: #047857;
+    --color-estimated: #b45309;
+    --color-assumed: #4338ca;
+  }
+
+  /* 2. Nord Light — Crisp Arctic fjord frost, ice cards & cobalt */
+  :root[data-theme='nord-light'] {
+    --color-bg: #eef2f7;
+    --color-text: #1e293b;
+    --color-accent: #255d94;
+    --color-subtle: #475569;
+    --color-surface: #e1e8f2;
+    --color-elevated: #f9fbfe;
+    --color-border: #c9d4e4;
+    --color-verified: #047857;
+    --color-estimated: #b45309;
+    --color-assumed: #4338ca;
+  }
+
+  /* 3. Sepia Travelogue — Warm archival vellum, folio cream & burnt sienna */
+  :root[data-theme='sepia'] {
+    --color-bg: #f3ebd7;
+    --color-text: #3b2a1e;
+    --color-accent: #924c1b;
+    --color-subtle: #6e5745;
+    --color-surface: #e7dcc1;
+    --color-elevated: #faf5e8;
+    --color-border: #d4c5a3;
+    --color-verified: #065f46;
+    --color-estimated: #9a3412;
+    --color-assumed: #3730a3;
+  }
+
+  /* 4. Carbon — Matte volcanic obsidian, elevated basalt & luminous teal */
+  :root[data-theme='carbon'] {
+    --color-bg: #111317;
+    --color-text: #f1f5f9;
+    --color-accent: #14b8a6;
+    --color-subtle: #94a3b8;
+    --color-surface: #1b1f26;
+    --color-elevated: #222730;
+    --color-border: #2c3340;
+    --color-verified: #34d399;
+    --color-estimated: #fbbf24;
+    --color-assumed: #818cf8;
+  }
+
+  /* 5. Midnight Atlas — Deep nautical chart navy, indigo panels & polar cyan */
+  :root[data-theme='midnight-atlas'] {
+    --color-bg: #09101f;
+    --color-text: #e2e8f0;
+    --color-accent: #38bdf8;
+    --color-subtle: #94a3b8;
+    --color-surface: #111c33;
+    --color-elevated: #162442;
+    --color-border: #1e3154;
+    --color-verified: #34d399;
+    --color-estimated: #fbbf24;
+    --color-assumed: #a78bfa;
+  }
+
+  html {
+    overflow-x: hidden;
+    width: 100%;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: var(--color-theme-bg);
+    color: var(--color-theme-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+    line-height: 1.55;
+  }
+}

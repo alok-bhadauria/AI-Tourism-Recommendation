@@ -1,0 +1,19 @@
+# Core Web, Configuration, Database & Security Dependencies
+fastapi>=0.115.0,<1.0.0
+uvicorn[standard]>=0.32.0,<1.0.0
+pydantic>=2.9.0,<3.0.0
+pydantic-settings>=2.6.0,<3.0.0
+email-validator>=2.2.0,<3.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# MongoDB Native Async Driver (replaces deprecated Motor)
+pymongo[srv]>=4.9.0,<5.0.0
+
+# Authentication & Security (Argon2id + JWT + Google OAuth verification)
+pwdlib[argon2]>=0.2.1,<1.0.0
+PyJWT[crypto]>=2.9.0,<3.0.0
+google-auth>=2.35.0,<3.0.0
+
+# Outbound HTTP & In-Memory TTL Caching
+httpx>=0.27.2,<1.0.0
+cachetools>=5.5.0,<7.0.0
